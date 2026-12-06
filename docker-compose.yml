@@ -1,0 +1,7 @@
+services:
+  saludo:
+    build: .
+    image: saludito-arq-k8s:1.0.0
+    container_name: mi-saludito
+    ports:
+      - "8000:8080"
