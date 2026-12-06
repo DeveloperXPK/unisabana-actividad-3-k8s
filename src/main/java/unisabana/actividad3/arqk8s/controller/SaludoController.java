@@ -10,7 +10,7 @@ public class SaludoController {
 
     @GetMapping("/saludo")
     public Map<String, String> saludo() {
-        return Map.of("mensaje", "Hola desde arq-k8s");
+        return Map.of("mensaje", "Chao desde arq-k8s");
     }
 
     @GetMapping("/health")
