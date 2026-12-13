@@ -16,7 +16,7 @@ public class SaludoController {
 
     @GetMapping("/saludo/{nombre}")
     public Map<String, String> saludoPersonalizado(@PathVariable String nombre) {
-        return Map.of("mensaje", "Hola " + nombre + ", desde arq-k8s");
+        return Map.of("mensaje", "Hasta luego, tenga buen dia " + nombre + ", desde arq-k8s");
     }
 
     @GetMapping("/health")
